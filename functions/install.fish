@@ -30,6 +30,7 @@ function install_packages
         libreoffice-fresh \
         ibus \
         ibus-libpinyin \
+        wl-clipboard \
         m17n-db
 
     sudo pacman -Syu --needed --noconfirm $packages

@@ -1,16 +1,9 @@
 source /usr/share/cachyos-fish-config/cachyos-config.fish
 
-fish_add_path -m ~/.local/bin
-
 # overwrite greeting
 # potentially disabling fastfetch
 function fish_greeting
 end
-
-# Set default editor for standard tools and sudoedit
-set -gx EDITOR nvim
-set -gx VISUAL nvim
-set -gx SUDO_EDITOR nvim
 
 # Sudo expansions
 for cmd in systemctl mount umount docker docker-compose
