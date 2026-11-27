@@ -81,3 +81,8 @@ KERNEL_CMDLINE[default]+="quiet nowatchdog splash rw rootflags=subvol=/@ rd.luks
 `
 2. Install LACT
 3. Make a new profile and limit GPU clock to 1500 Mhz (rx 590)
+
+# MacOS specific
+## Allow character repetition instead of accent thingy
+1. Run `defaults write -g ApplePressAndHoldEnabled -bool false`
+2. Log out and log in again. Done.
